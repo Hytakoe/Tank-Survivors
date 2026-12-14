@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc907c3a1a311854fa862820299e1ac3, type: 3}
+  m_Name: Hull_fortress_Mythic
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.TankPartData
+  partType: 0
+  rarity: 5
+  titleRu: "\u2605 \u041E\u0441\u043D\u043E\u0432\u0430 \xAB\u041A\u0440\u0435\u043F\u043E\u0441\u0442\u044C\xBB"
+  titleEn: "\u2605 Fortress Hull"
+  titleTr: "\u2605 Kale G\xF6vdesi"
+  descRu: "+451 \u043F\u0440\u043E\u0447\u043D\u043E\u0441\u0442\u044C, +41% \u0431\u0440\u043E\u043D\u044F,
+    -6% \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u044C, +8 \u0440\u0435\u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u044F,
+    +1 \u0440\u0435\u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u044F, +1,5 \u0440\u0435\u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u044F\n<color=red>\u041C\u0418\u0424:
+    \u041F\u0430\u0441\u0441\u0438\u0432: \u0443\u0440\u043E\u043D \u043F\u0440\u0438
+    \u0441\u0442\u043E\u043B\u043A\u043D\u043E\u0432\u0435\u043D\u0438\u0438 = \u0443\u0440\u043E\u043D\u0443
+    \u0442\u0430\u043D\u043A\u0430</color>"
+  descEn: '+451 HP, +41% Armor, -6% Speed, +8 Regen, +1 Regen, +1,5 Regen
+
+    <color=red>MYTH:
+    Passive: collision dmg = tank dmg</color>'
+  descTr: "+451 Can, +41% Z\u0131rh, -6% H\u0131z, +8 Yenilenme, +1 Yenilenme, +1,5 Yenilenme\n<color=red>M\u0130T:
+    Pasif: çarpışma hasarı = tank hasarı</color>"
+  tint: {r: 0.88, g: 0.7, b: 0.55, a: 1}
+  iconName: icon_Hull_fortress_v2
+  mods:
+  - type: 0
+    value: 451
+    isPercent: 0
+  - type: 2
+    value: 0.41
+    isPercent: 0
+  - type: 1
+    value: -0.060000006
+    isPercent: 1
+  - type: 3
+    value: 8
+    isPercent: 0
+  - type: 3
+    value: 1
+    isPercent: 0
+  - type: 3
+    value: 1.5
+    isPercent: 0

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26aad18118b53084784404c49f487679, type: 3}
+  m_Name: elite
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.EnemyData
+  displayNameRu: "\u042D\u043B\u0438\u0442\u043D\u044B\u0439"
+  displayNameEn: Elite
+  displayNameTr: Elit
+  spriteName: enemy_hex
+  tint: {r: 0.7, g: 0.5, b: 0.85, a: 1}
+  scale: 1.2
+  maxHp: 170
+  moveSpeed: 1.45
+  contactDamage: 24
+  contactCooldown: 0.6
+  xpValue: 10
+  isRanged: 0
+  attackRange: 6
+  preferredRange: 4.5
+  shotInterval: 2
+  shotDamage: 10
+  shotSpeed: 6
+  partDropChance: 0.1
+  medkitDropChance: 0.02
+  startTime: 420
+  weight: 2
+  isBoss: 0

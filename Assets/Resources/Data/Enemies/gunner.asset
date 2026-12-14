@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26aad18118b53084784404c49f487679, type: 3}
+  m_Name: gunner
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.EnemyData
+  displayNameRu: "\u041F\u0443\u043B\u0435\u043C\u0451\u0442\u0447\u0438\u043A"
+  displayNameEn: Gunner
+  displayNameTr: Makineli
+  spriteName: enemy_hex
+  tint: {r: 0.6, g: 0.85, b: 0.55, a: 1}
+  scale: 1.1
+  maxHp: 55
+  moveSpeed: 1.2
+  contactDamage: 8
+  contactCooldown: 0.6
+  xpValue: 4
+  isRanged: 1
+  attackRange: 8
+  preferredRange: 6
+  shotInterval: 1.2
+  shotDamage: 7
+  shotSpeed: 7
+  partDropChance: 0.05
+  medkitDropChance: 0.02
+  startTime: 300
+  weight: 3
+  isBoss: 0

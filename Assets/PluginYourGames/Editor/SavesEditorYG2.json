@@ -1,0 +1,18 @@
+{
+    "intExample": 5,
+    "strExample": "Hello!",
+    "boolExample": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "idSave": 892,
+    "bestTime": 869.2147827148438,
+    "bestKills": 8383,
+    "bestLevel": 67,
+    "bestScore": 840038,
+    "totalRuns": 108,
+    "lang": "ru",
+    "musicVolume": 0.03653900697827339
+}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc907c3a1a311854fa862820299e1ac3, type: 3}
+  m_Name: Hull_standard_Common
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.TankPartData
+  partType: 0
+  rarity: 0
+  titleRu: "\u0421\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u0430\u044F \u043E\u0441\u043D\u043E\u0432\u0430"
+  titleEn: Standard Hull
+  titleTr: "Standart G\xF6vde"
+  descRu: "+25 \u043F\u0440\u043E\u0447\u043D\u043E\u0441\u0442\u044C, +1 \u0440\u0435\u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u044F"
+  descEn: +25 HP, +1 Regen
+  descTr: +25 Can, +1 Yenilenme
+  tint: {r: 0.85, g: 0.9, b: 0.8, a: 1}
+  iconName: icon_Hull_standard_v2
+  mods:
+  - type: 0
+    value: 25
+    isPercent: 0
+  - type: 3
+    value: 1
+    isPercent: 0

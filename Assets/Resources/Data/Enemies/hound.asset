@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26aad18118b53084784404c49f487679, type: 3}
+  m_Name: hound
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.EnemyData
+  displayNameRu: "\u0413\u043E\u043D\u0447\u0430\u044F"
+  displayNameEn: Hound
+  displayNameTr: "Av K\xF6pe\u011Fi"
+  spriteName: enemy_triangle
+  tint: {r: 0.9, g: 0.6, b: 0.35, a: 1}
+  scale: 1
+  maxHp: 18
+  moveSpeed: 3.7
+  contactDamage: 10
+  contactCooldown: 0.6
+  xpValue: 2
+  isRanged: 0
+  attackRange: 6
+  preferredRange: 4.5
+  shotInterval: 2
+  shotDamage: 10
+  shotSpeed: 6
+  partDropChance: 0.03
+  medkitDropChance: 0.02
+  startTime: 180
+  weight: 5
+  isBoss: 0

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26aad18118b53084784404c49f487679, type: 3}
+  m_Name: hunter
+  m_EditorClassIdentifier: Assembly-CSharp::TankGame.Data.EnemyData
+  displayNameRu: "\u041E\u0445\u043E\u0442\u043D\u0438\u043A"
+  displayNameEn: Hunter
+  displayNameTr: "Avc\u0131"
+  spriteName: enemy_triangle
+  tint: {r: 0.95, g: 0.2, b: 0.2, a: 1}
+  scale: 1.1
+  maxHp: 200
+  moveSpeed: 3.85
+  contactDamage: 18
+  contactCooldown: 0.6
+  xpValue: 6
+  isRanged: 0
+  attackRange: 6
+  preferredRange: 4.5
+  shotInterval: 2
+  shotDamage: 10
+  shotSpeed: 6
+  partDropChance: 0.06
+  medkitDropChance: 0.02
+  isHunter: 1
+  startTime: 600
+  weight: 8
+  isBoss: 0

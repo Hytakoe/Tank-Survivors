@@ -1,0 +1,3 @@
+﻿Build path: H:/UnityProjects/My project build
+Build number: 13
+PluginYG version: 2.0092
